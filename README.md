@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="portfolio-banner.png" alt="Healthcare Technology and Data Analytics Portfolio — clinical operations, business intelligence and software implementation" width="100%">
+<img src="portfolio-banner.png" alt="Healthcare Technology and Data Analytics Portfolio: clinical operations, business intelligence and software implementation" width="100%">
 
 [**Featured projects**](#featured-projects) · [**Project library**](#project-library) · [**Run locally**](#run-locally) · [**IIT learning library**](https://github.com/asd1298/iit-data-science-portfolio)
 
