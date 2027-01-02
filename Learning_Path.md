@@ -1,6 +1,8 @@
 # Learning paths
 
-Practical learning demonstrations organized by education and career direction.
+Career focus: healthcare technology implementation, clinical operations analytics, and AI adoption.
+
+Practical learning demonstrations organized by education and career direction. The [IIT Guwahati learning library](https://github.com/asd1298/iit-data-science-portfolio) complements these applied projects.
 
 | Track | Sequence |
 |---|---|
